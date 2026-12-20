@@ -3,7 +3,7 @@
 The purpose of the wiki is to cover all documentation pertaining to adding and editing quotes.
 
 
-# Finding, Adding, and Editing Quotes
+# Quote Criteria
 
 This section outlines the criteria to follow when adding a new quote or evaluating if an existing quote should be modified (or removed). Every quote for the clock should conform to these criteria (for the most part; some of the criteria are subjective and/or loosly enforced).
 
@@ -299,7 +299,7 @@ Which will be formatted as:
 
 The tables below outline times where all of the following are true:
 - There is only one quote for that time.
-- The quote doesn't match the criteria listed in [Finding, Adding, and Editing Quotes](#finding-adding-and-editing-quotes).
+- The quote doesn't match the criteria listed in [Quote Criteria](#quote-criteria).
 - The quote cannot be removed since it's the only option for that time.
 
 | 00:00 | 01:00 | 02:00 | 03:00 | 04:00 | 05:00 | 06:00 | 07:00 | 08:00 | 09:00 | 10:00 | 11:00 |

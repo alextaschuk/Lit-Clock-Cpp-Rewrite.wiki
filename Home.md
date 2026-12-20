@@ -1,0 +1,1 @@
+The purpose of the wiki is to cover documentation relating to quotes.

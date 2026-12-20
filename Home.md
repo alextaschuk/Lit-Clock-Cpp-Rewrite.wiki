@@ -63,7 +63,7 @@ Example 2:
 >
 > —_Blood Rites_, Jim Butcher
 
-This quote was being used for both 09:47 and 09:48. It _technically_ can be used for 10:00, but it should not be. See [Does the quote specify an exact hour and minute?](#does-the-quote-specify-an-exact-hour-and-minute) for an explanation.
+This quote was being used for both 09:47 and 09:48. It _technically_ can be used for 10:00, but it should not be (see [Does the quote specify an exact hour and minute?](#does-the-quote-specify-an-exact-hour-and-minute) for an explanation).
 
 Looking over the three options:
 
@@ -97,7 +97,7 @@ By itself, this quote does not require more context to understand it. However, w
 
 > It was **nine o’clock** when we finished breakfast and went out on the porch. The night had made a sharp difference in the weather, and there was an autumn flavor in the air. —_The Great Gatsby_, F. Scott Fitzgerald
 
-When deciding whether or not to add additional (albeit useless) context, it's important to consider the size of the clock's display. An extra sentence may enhance the quote, but depending on the overall length of the quote, the size of text on the display could be reduced making it harder to read the time.
+When deciding whether or not to add additional (albeit unnecessary) context, it's important to consider the size of the clock's display. An extra sentence may enhance the quote, but depending on the overall length of the quote, the size of text on the display could be reduced making it harder to read the time.
 - This is a very subjective decision, but I try to keep quotes between 4 and 8 lines long.
 
 
@@ -177,7 +177,7 @@ Example 3:
 
 This section covers how to correctly puntuctuate quotes and format them with things like italic and bold text.
 
-### Using the Correct Characters for Punctuation Marks
+### Using the correct characters for punctuation marks
 
 The left double quotation mark (`“`, `U+201C`) and right double quotation mark (`”`, `U+201D`) should be used instead of the double quotation mark (`"`, `U+0022`).
 
@@ -207,11 +207,20 @@ Other punctuation should use the correct unicode character, such as en dashes (`
     > But by nine, when the boys finished work—during which they noticed nothing amiss—the sun had risen, delivering another day of pheasant-season perfection. —_In Cold Blood_, Truman Capote
 
 
-
-
 ## Text Formatting
 
 In some instances, it is worth preserving some or all of a quote's original formatting. Text can be formatted by wrapping one or more characters with a formatting delimiter.
+
+
+**Quick Reference Table**
+
+| Delimiter                                    | Description                                                                                                                     |
+| -------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------- |
+| `_` (`U+005F`, Underscore)                   | _Italicizes_ text                                                                                                               |
+| `*` (`U+002A`, Asterisk)                     | **Bolds** text                                                                                                                  |
+| `*_`                                         | Makes text ***italic and bold***                                                                                                |
+| `\n` (`U+000A`, End of Line, or just `"\n"`) | Moves any/all succeeding characters to the next line of text (any text that doesn't fit on the new line is wrapped like normal) |
+| `\` (U+005C, Reverse Solidus/Backslash)      | Renders the succeeding character as the string literal version of itself.                                                       |
 
 ### Italic `_` (U+005F, Low Line/Underscore)
 
